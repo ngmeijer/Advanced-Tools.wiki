@@ -131,4 +131,4 @@ In this demonstration, they still struggle a bit in the beginning but around epi
 
 <img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5937138f-3875-432a-8cde-e69799223db5" width="600">
 
-However, when this brain is now used to move our agent to the target (
+However, this brain is trained to move the agent to the position it knows. When we move the target, it's suddenly unable to find it and will get confused.  This is why some randomness as an input is required, to make sure it's able to adapt to environment changes.
