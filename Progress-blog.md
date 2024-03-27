@@ -54,7 +54,9 @@ I spent a few hours trying to get the MLAgents package from Unity working, which
 To familiarize myself with the machine learning concept, I started with a simple "Move to position" AI brain. I wanted to get the basics down first before moving on to my actual concept, which is climbing walls with increasing difficulty.
 For now, I used the tutorial video mentioned earlier.
 
+
 <img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/263fe54a-547c-4bca-be06-91a139348354" width="600">
+
 
 
 ```csharp
