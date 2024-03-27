@@ -131,3 +131,9 @@ https://github.com/ngmeijer/Advanced-Tools/assets/58357808/114d4d95-764a-4629-ac
 Well, that's a bummer. The only thing that changed is that the agents are pretty much in one place now. Probably because the agent is unable to find the target and only gets negative rewards. So it's safest to stay where it is and at least not get punished...
 
 I can always try forcing the initial learning process, by controlling the agents myself and manually move them towards the target. When they received the reward from that, I will leave them to figure it out on their own. I'll do that and then show the results here.
+
+
+https://github.com/ngmeijer/Advanced-Tools/assets/58357808/350cb1e2-b4b2-43a9-9970-d15072be17b2
+
+
+That fixed it! Before this video, I manually let them hit the target a few times. Now in this demonstration, they still struggle a bit in the beginning but around episode 90 they suddenly all start to understand and we only see green floors from then on. Now, let's make it a bit more difficult by placing the target back to where we placed it the first time.
