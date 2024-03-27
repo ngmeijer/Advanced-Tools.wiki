@@ -116,7 +116,10 @@ Other than that, we can also speed up training by using more than just 1 agent. 
 
 Now, it is time to start training!
 
-<img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/93a418ea-e0fd-4056-a7ab-89c6ec47ffb6" width="600">
+
+https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a8d3f416-66f7-498b-8d32-caabe3f305f3
+
+
 
 For visualization, I assign a red material to the ground when the agent receives a negative reward, and a green material when it receives a positive reward. As you can see, all the testing environments are red right now, even after (already, because of mass-testing) 31 episodes. I expect that is because the agent does not know what to look for, and only wanders around. In an attempt to tackle this, I start by placing the target much closer than it was before.
 
