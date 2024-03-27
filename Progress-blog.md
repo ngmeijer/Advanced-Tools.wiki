@@ -107,9 +107,7 @@ With this code, the agent tries to get positive rewards by colliding with the gr
 
 <img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/b4ad8983-096f-4599-ba05-8a3c95a9bf62" width="600">
 
-However, theoretically it is possible that the agent never actually collides with the target and only learns to avoid the walls. To prevent this, we set the `MaxStep` value to something like 1000. This is the total amount of movements the agent can perform before starting a new "episode" (= new training day, basically).
-
-Other than that, we can also speed up training by using more than just 1 agent. For now, I settled with 16 seperate training environments.
+We can speed up training by using more than just 1 agent. For now, I settled with 16 seperate training environments.
 
 <img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/0368545c-342a-4106-b02b-90b9eaf3622b" width="600">
 
@@ -126,3 +124,10 @@ For visualization, I assign a red material to the ground when the agent receives
 <img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e006fb82-205e-412b-a54d-8ad6a4a3edf4" width="600">
 
 When most agents have collided with it a few times, only green floors should start to appear. Let's see if that expectation holds up.
+
+
+https://github.com/ngmeijer/Advanced-Tools/assets/58357808/114d4d95-764a-4629-ac83-67efc16f3cc6
+
+Well, that's a bummer. The only thing that changed is that the agents are pretty much in one place now. Probably because the agent is unable to find the target and only gets negative rewards. So it's safest to stay where it is and at least not get punished...
+
+I can always try forcing the initial learning process, by controlling the agents myself and manually move them towards the target. When they received the reward from that, I will leave them to figure it out on their own. I'll do that and then show the results here.
