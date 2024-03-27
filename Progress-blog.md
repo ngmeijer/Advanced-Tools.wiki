@@ -125,15 +125,10 @@ For visualization, I assign a red material to the ground when the agent receives
 
 When most agents have collided with it a few times, only green floors should start to appear. Let's see if that expectation holds up.
 
-
-https://github.com/ngmeijer/Advanced-Tools/assets/58357808/114d4d95-764a-4629-ac83-67efc16f3cc6
-
-Well, that's a bummer. The only thing that changed is that the agents are pretty much in one place now. Probably because the agent is unable to find the target and only gets negative rewards. So it's safest to stay where it is and at least not get punished...
-
-I can always try forcing the initial learning process, by controlling the agents myself and manually move them towards the target. When they received the reward from that, I will leave them to figure it out on their own. I'll do that and then show the results here.
-
-
 https://github.com/ngmeijer/Advanced-Tools/assets/58357808/350cb1e2-b4b2-43a9-9970-d15072be17b2
 
+In this demonstration, they still struggle a bit in the beginning but around episode 90 they suddenly all start to understand and we only see green floors from then on. Now, let's copy the brain generated from this training and start using it as our training brain. It looks like this in Unity:
 
-That fixed it! Before this video, I manually let them hit the target a few times. Now in this demonstration, they still struggle a bit in the beginning but around episode 90 they suddenly all start to understand and we only see green floors from then on. Now, let's make it a bit more difficult by placing the target back to where we placed it the first time.
+<img src="https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5937138f-3875-432a-8cde-e69799223db5" width="600">
+
+However, when this brain is now used to move our agent to the target (
