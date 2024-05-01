@@ -14,6 +14,6 @@
 
 * [23-04 | 24-04](https://github.com/ngmeijer/Advanced-Tools/wiki/23%E2%80%9004%E2%80%902024-%7C-24%E2%80%9004%E2%80%902024)
 
-* [25-04 | 30-04](https://github.com/ngmeijer/Advanced-Tools/wiki/25%E2%80%9004%E2%80%902024-%7C-26%E2%80%9004%E2%80%902024)
+* [25-04 | 30-04](https://github.com/ngmeijer/Advanced-Tools/wiki/25%E2%80%9004%E2%80%902024-%7C-30%E2%80%9004%E2%80%902024)
 
 <h1>Starting with different concept</h1>
