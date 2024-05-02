@@ -2,6 +2,8 @@ Welcome to the Advanced-Tools wiki!
 
 This is still a course in progress, but you can follow along here on the wiki.
 
+__Please refer to the sidebar on the right!__
+
 The evaluation proposal I submitted and what the final result should look like:
 
 
