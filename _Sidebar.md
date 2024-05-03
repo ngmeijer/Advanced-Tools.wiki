@@ -20,4 +20,4 @@
 
 * [01-05](https://github.com/ngmeijer/Advanced-Tools/wiki/01%E2%80%9005%E2%80%902024)
 
-* [02-05](https://github.com/ngmeijer/Advanced-Tools/wiki/02%E2%80%9005%E2%80%902024)
+* [02-05 | 03-05](https://github.com/ngmeijer/Advanced-Tools/wiki/02%E2%80%9005%E2%80%902024-%7C-03%E2%80%9005%E2%80%902024)
