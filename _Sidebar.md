@@ -23,3 +23,5 @@
 * [02-05 | 03-05](https://github.com/ngmeijer/Advanced-Tools/wiki/02%E2%80%9005%E2%80%902024-%7C-03%E2%80%9005%E2%80%902024)
 
 * [06-05 | 07-05](https://github.com/ngmeijer/Advanced-Tools/wiki/06%E2%80%9005%E2%80%902024-%7C-07%E2%80%9005%E2%80%902024)
+
+* [08-05 | 10-05](https://github.com/ngmeijer/Advanced-Tools/wiki/08%E2%80%9005%E2%80%902024-%7C-10%E2%80%9005%E2%80%902024)
