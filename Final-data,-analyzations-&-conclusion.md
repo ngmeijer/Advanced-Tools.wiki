@@ -2,7 +2,23 @@
 
 While collecting data for negative reinforcement, I found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, I decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations I have, which is a good thing because there are a lot.
 
+So for negative reinforcement, I will visualize the following scenarios:
+
+* Low rock damage, high punishment
+* Low rock damage, low punishment
+* Low rock damage, high punishment with health potions
+* Low rock damage, low punishment with health potions.
+
+As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct, since
+
 <h1>Positive reinforcement</h1>
+
+As for positive reinforcements, the data sets I collected are from the following scenarios:
+
+* low collectible reward (0.1)
+* medium collectible reward (0.5)
+* high collectible reward (0.9)
+
 Analyzing the total amount of found collectibles and the cumulative reward, it seems that there is a linear connection between the size of the reward and how motivated the agent is to explore the area to find collectibles. This is confirmed by both the trendlines in the graphs, as well as the boxplots. Reading the boxplot, rewarding the player with a high reward (0.9) results in:
 - a median of ~2.7 collected coins, while only rewarding 0.5 results in a median of ~1.1.
 
@@ -13,3 +29,6 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 ![PositiveReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7dadb37d-4ce7-4d17-9c5f-57086d758f35)# 
 <img width=400 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/3275cd64-ab52-4664-8d09-ab3bb3061940>
 <img width=400 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/8ccadfc5-6d9a-468c-a6be-2040810fe6d2>
+
+
+<h1>Mixed reinforcement</h1>
