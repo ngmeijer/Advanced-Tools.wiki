@@ -49,3 +49,12 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 <h1>Mixed reinforcement</h1>
 
 Now, I want to test what happens when both positive and negative reinforcement (with health potions) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
+
+The tests I will include for this are:
+
+* Low rock punishment, low collectible reward
+* Low rock punishment, high collectible reward
+* High rock punishment, low collectible reward
+* High rock punishment, high collectible reward
+
+All sessions will have health potions enabled.
