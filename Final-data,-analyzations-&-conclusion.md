@@ -16,9 +16,9 @@ As described earlier (in another post), the health potions themselves do not pro
 <img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f08a2111-fc03-4e51-acf0-6d7d99ecc083>
 
 <br>
-<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/0cebd4c7-9f2c-4bb1-a110-005f37d2424d>
-<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9085e206-004f-47a0-9e38-2e06c62ddba7>
-<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f72b33b7-70ac-4d7d-be2f-46ff31e7ef16>
+<img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/0cebd4c7-9f2c-4bb1-a110-005f37d2424d>
+<img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9085e206-004f-47a0-9e38-2e06c62ddba7>
+<img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f72b33b7-70ac-4d7d-be2f-46ff31e7ef16>
 
 
 <h1>Positive reinforcement</h1>
