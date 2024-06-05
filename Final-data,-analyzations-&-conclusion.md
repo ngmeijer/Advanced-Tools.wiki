@@ -11,15 +11,20 @@ So for negative reinforcement, I will visualize the following scenarios:
 
 As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct. Specifically, it is related to a form of delayed gratification, since it allows the agent to spend a longer amount of time in the environment to maximize its cumulative reward. In hindsight, I realize that using health potions in an environment that only allows negative reinforcement has no effect, since there is no way to *maximize* its reward, but rather only *minimize its negative cumulative reward*. 
 
-<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/2134d42f-d8e7-4017-83f2-c3c7a55447ab>
-<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/fda8bfb3-c1b7-4b79-ad98-1a338969e99a>
-<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f08a2111-fc03-4e51-acf0-6d7d99ecc083>
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/61edca63-6083-49c9-b8c6-9da02bf05f7d>
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e002e476-3add-42c1-be7f-6a75d708e737>
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/435a9af3-97ba-4b8f-b476-188b6a9f4cfd>
 
 <br>
 <img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/0cebd4c7-9f2c-4bb1-a110-005f37d2424d>
 <img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9085e206-004f-47a0-9e38-2e06c62ddba7>
-<img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f72b33b7-70ac-4d7d-be2f-46ff31e7ef16>
+<img height=800 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7fd63242-b65a-49cd-afae-77aec6a2c5a0>
 
+Comparing the data sets of a low punishment (-0.1) vs a high punishment (-0.9), it seems that the low punishment results in a better learning response. For example in the graph that displays the rock hit count, the trendline for a low punishment decreases at a quicker rate than the high punishment. This suggests that the agent has been taught earlier not to hit the rocks. This analysis is supported by its boxplot, since both the median is lower and the total size of the boxplot is larger, meaning there is more variation in the data.
+
+The boxplot for episode duration also shows a much smaller boxplot size, showing that most (exceptions being the outliers ranging to 40 seconds) episodes fulfilled the episode at 120 seconds.
+
+With these data analysises, I can conclude that a lower/less harsh punishment results in an agent that is more motivated to learn. 
 
 <h1>Positive reinforcement</h1>
 
