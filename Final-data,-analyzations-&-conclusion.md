@@ -11,6 +11,16 @@ So for negative reinforcement, I will visualize the following scenarios:
 
 As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct. Specifically, it is related to a form of delayed gratification, since it allows the agent to spend a longer amount of time in the environment to maximize its cumulative reward. In hindsight, I realize that using health potions in an environment that only allows negative reinforcement has no effect, since there is no way to *maximize* its reward, but rather only *minimize its negative cumulative reward*. 
 
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/2134d42f-d8e7-4017-83f2-c3c7a55447ab>
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/fda8bfb3-c1b7-4b79-ad98-1a338969e99a>
+<img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f08a2111-fc03-4e51-acf0-6d7d99ecc083>
+
+<br>
+<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/0cebd4c7-9f2c-4bb1-a110-005f37d2424d>
+<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9085e206-004f-47a0-9e38-2e06c62ddba7>
+<img height=1000 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f72b33b7-70ac-4d7d-be2f-46ff31e7ef16>
+
+
 <h1>Positive reinforcement</h1>
 
 As for positive reinforcements, the data sets I collected are from the following scenarios:
