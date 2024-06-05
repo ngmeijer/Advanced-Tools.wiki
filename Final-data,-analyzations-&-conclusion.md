@@ -9,7 +9,7 @@ So for negative reinforcement, I will visualize the following scenarios:
 * Low rock damage, high punishment with health potions
 * Low rock damage, low punishment with health potions.
 
-As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct, since
+As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct. Specifically, it is related to a form of delayed gratification, since it allows the agent to spend a longer amount of time in the environment to maximize its cumulative reward. In hindsight, I realize that using health potions in an environment that only allows negative reinforcement has no effect, since there is no way to *maximize* its reward, but rather only *minimize its negative cumulative reward*. 
 
 <h1>Positive reinforcement</h1>
 
