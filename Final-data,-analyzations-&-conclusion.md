@@ -58,3 +58,9 @@ The tests I will include for this are:
 * High rock punishment, high collectible reward
 
 All sessions will have health potions enabled.
+
+![MixedReinforcement-HealthPotionCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c033d0f3-eb67-4fbf-b8da-c400c224f8cd)
+![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
+![MixedReinforcement-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/24eba28a-8e8d-45f9-b0e5-b0c9b5ceb63e)
+![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
+![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
