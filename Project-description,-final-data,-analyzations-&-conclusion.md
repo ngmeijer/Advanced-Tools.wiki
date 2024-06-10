@@ -86,6 +86,8 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 
 Now, I want to test what happens when both positive and negative reinforcement (with health potions vs without) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
 
+
+<h2>Mixed reinforcement *with* health potions</h2>
 The tests I will include for this are:
 
 * Low rock punishment, low collectible reward
@@ -113,6 +115,10 @@ As for the 'rock hitting' data, it is clear that taking more risk by acting gree
 ![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
 
 As established before, the 'high punishment, low reward' parameters demand the agent takes very little action besides trying to avoid rocks as best it can. All parameter scenarios are able to teach the agent to live longer, since they all show a rising trendline in agent survival time. However, there is not one behaviour that is ultimately superior to the others, probably because the max amount of time an episode can take (120s) is just too short to show  any significant winner.
+
+<h2>Mixed reinforcement *without* health potions</h2>
+
+
 
 <h1>Conclusion</h1>
 
