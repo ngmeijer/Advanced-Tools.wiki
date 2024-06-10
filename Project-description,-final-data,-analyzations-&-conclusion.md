@@ -18,7 +18,7 @@ I have always been intrigued by AI (as many others, introduced to it by NPC beha
 
 <h2>PPO (Promixal Policy Optimization)</h2>
 
-PPO is a popular reinforcement learning algorithm, that uses a stochastic policy rather than a deterministic one (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization).
+PPO is one of the most popular reinforcement learning algorithms out there (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization).
 
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/29765ef3-a06b-403e-bb69-d8e48aceaad0)
 
