@@ -61,7 +61,7 @@ All sessions will have health potions enabled.
 
 ![MixedReinforcement-HealthPotionCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c033d0f3-eb67-4fbf-b8da-c400c224f8cd)
 
-In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description I found is 'sacrificing your happiness today so that you can be happy tomorrow'. 
+In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost, so no immediate effect on the cumulative reward. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description I found is 'sacrificing your happiness today so that you can be happy tomorrow'. 
 
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
 
@@ -76,6 +76,12 @@ As for the 'rock hitting' data, it is clear that taking more risk by acting gree
 ![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
 ![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
 
-As can be expected, a low punishment and a low reward results in barely any agent activity and therefore a low cumulative reward. However, it does seem that those parameters also result in the best rock avoidance capabilities, as is proven by the 'rock hit count' graph. I initially expected the 'low reward, high punishment' parameters would provide that behaviour since the emphasis would have been on actively avoiding rocks because of the higher punishment. 
+As established before, the 'high punishment, low reward' parameters demand the agent takes very little action besides trying to avoid rocks as best it can. All parameter scenarios are able to teach the agent to live longer, since they all show a rising trendline in agent survival time. However, there is not one behaviour that is ultimately superior to the others, probably because the max amount of time an episode can take (120s) is just too short to show  any significant winner.
 
-As for the worst 'rock avoidance' performer, it is again as expected, the 'low punishment, high reward'. The agent cares less about not hitting the rocks than about colliding with collectibles. This is by far the best collectible finding behaviour though. 
+<h1>Resources used</h1>
+
+Conti, R. (2024, April 16). delay of gratification. Encyclopedia Britannica. https://www.britannica.com/science/delay-of-gratification
+
+Code Monkey. (2020, November 29). How to use Machine Learning AI in Unity! (ML-Agents) [Video]. YouTube. https://www.youtube.com/watch?v=zPFU30tbyKs
+
+Yosider. (n.d.-a). ml-agents-1/docs/Training-PPO.md at master · yosider/ml-agents-1. GitHub. https://github.com/yosider/ml-agents-1/blob/master/docs/Training-PPO.md
