@@ -64,9 +64,14 @@ All sessions will have health potions enabled.
 In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description I found is 'sacrificing your happiness today so that you can be happy tomorrow'. 
 
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
+
+Here, we can see how well the agent performs collecting coins while avoiding rocks simultaneously. Unsurprisingly, the low rock punishment combined with high coin reward results in the best collecting behaviour. However, an unexpected result is that the 'low punishment, low reward' parameters are placed 2nd in this tier, so even better than the 'high punishment, high reward' parameters. 
+
+And as predicted, the 'high punishment, low reward' results in very little collection behaviour activation. 
+
 ![MixedReinforcement-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/24eba28a-8e8d-45f9-b0e5-b0c9b5ceb63e)
 
-However, as health potion collection increases, so does the amount of rock hits. It seems that the agent has been able to learn that the reward (health potions) is greater than the risk (damage from the rocks).
+As for the 'rock hitting' data, it is clear that taking more risk by acting greedily towards collectibles results in more rocks being hit, since most behaviours show a rising trend in rock hit count, with the 'low punishment, high reward' again taking the lead. It seems that the 'high punishment, high reward' and 'low punishment, low reward' result in roughly the same behaviour, which is again a rising trendline.
 
 ![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
 ![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
