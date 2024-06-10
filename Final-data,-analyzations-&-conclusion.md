@@ -48,7 +48,7 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 
 <h1>Mixed reinforcement</h1>
 
-Now, I want to test what happens when both positive and negative reinforcement (with health potions) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
+Now, I want to test what happens when both positive and negative reinforcement (with health potions vs without) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
 
 The tests I will include for this are:
 
@@ -60,6 +60,9 @@ The tests I will include for this are:
 All sessions will have health potions enabled.
 
 ![MixedReinforcement-HealthPotionCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c033d0f3-eb67-4fbf-b8da-c400c224f8cd)
+
+In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. 
+
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
 ![MixedReinforcement-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/24eba28a-8e8d-45f9-b0e5-b0c9b5ceb63e)
 ![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
