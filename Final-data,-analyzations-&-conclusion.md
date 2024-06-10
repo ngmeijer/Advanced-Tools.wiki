@@ -1,3 +1,18 @@
+<h1>Project description</h1>
+
+In this project, I will be performing machine learning sessions, where data will be collected to compare different parameters and visualize what parameters result in the best behaviour for the training environment.
+
+>Implement the MLAgents package in Unity on a Machine Learning agent to enable it to learn to play a minigame: avoiding falling rocks, possibly engage into combat with other agents and collect valuable items, while the level becomes more difficult in terms of (for example) rock count, falling speed, damage & a dynamic environment as different parameter values, and compare the highscores for each unique set of level parameters (positive vs negative reinforcement learning).
+
+I decided not to continue with the agent vs agent combat scenario, since I already have *a lot* of graphs. I still explored it to a far extent but did not include it in the final results. 
+
+I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/)), because of how it's relatively easy to use and good performance. 
+
+
+<h1>Justification</h1>
+
+I have always been intrigued by AI (as many others, introduced to it by NPC behaviour in games). So during some Personal Portfolio courses, many group projects and now the Advanced Tools course, I have been exploring different directions the Artificial Intelligence field can go in. That includes behaviour trees, finite state machines, pathfinding algorithms, flocking behaviour, flowfields and machine learning. It is probably the direction I will do my graduation in and perhaps also my specialty after graduation (eventually, very possible I will first become a general Unity Developer).
+
 <h1>Negative reinforcement</h1>
 
 While collecting data for negative reinforcement, I found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, I decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations I have, which is a good thing because there are a lot.
