@@ -12,10 +12,17 @@ I decided not to continue with the agent vs agent combat scenario, since I alrea
 
 I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/)), because of how it's relatively easy to use and good performance. 
 
+<h2>PPO (Promixal Policy Optimization</h2>
+
 
 <h1>Justification</h1>
 
 I have always been intrigued by AI (as many others, introduced to it by NPC behaviour in games). So during some Personal Portfolio courses, many group projects and now the Advanced Tools course, I have been exploring different directions the Artificial Intelligence field can go in. That includes behaviour trees, finite state machines, pathfinding algorithms, flocking behaviour, flowfields and machine learning. It is probably the direction I will do my graduation in and perhaps also my specialty after graduation (eventually, very possible I will first become a general Unity Developer).
+
+<h1>Possible future iterations</h1>
+
+To further develop this prototype, I would fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game (since I have been wondering how machine learning could be applied to an actual game scenario), this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. 
+
 
 <h1>Negative reinforcement</h1>
 
