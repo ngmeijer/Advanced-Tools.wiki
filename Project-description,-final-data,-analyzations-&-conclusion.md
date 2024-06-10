@@ -28,7 +28,10 @@ This diagram visualizes the process of looping the PPO algorithm. The goal is to
 
 <h1>Possible future iterations</h1>
 
-To further develop this prototype, I would fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game (since I have been wondering how machine learning could be applied to an actual game scenario), this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. 
+To further develop this prototype, I would:
+
+* Fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game (since I have been wondering how machine learning could be applied to an actual game scenario), this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. 
+* It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. This would result in a more dynamic environment, a more complex neural network and more interesting AI behaviour.
 
 
 <h1>Negative reinforcement</h1>
