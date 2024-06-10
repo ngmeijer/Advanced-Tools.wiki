@@ -12,7 +12,12 @@ I decided not to continue with the agent vs agent combat scenario, since I alrea
 
 I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/)), because of how it's relatively easy to use and good performance. 
 
-<h2>PPO (Promixal Policy Optimization</h2>
+<h2>PPO (Promixal Policy Optimization)</h2>
+
+PPO is a popular reinforcement learning algorithm, that uses a stochastic policy rather than a deterministic one (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization).
+
+A stochastic policy means that the next state of the environment is fully determined by the action of its agents. That means that in this prototype, the environment is affected only 
+
 
 
 <h1>Justification</h1>
@@ -104,7 +109,13 @@ As for the 'rock hitting' data, it is clear that taking more risk by acting gree
 
 As established before, the 'high punishment, low reward' parameters demand the agent takes very little action besides trying to avoid rocks as best it can. All parameter scenarios are able to teach the agent to live longer, since they all show a rising trendline in agent survival time. However, there is not one behaviour that is ultimately superior to the others, probably because the max amount of time an episode can take (120s) is just too short to show  any significant winner.
 
+<h1>Conclusion</h1>
+
+
+
 <h1>Resources used</h1>
+
+Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization
 
 Conti, R. (2024, April 16). delay of gratification. Encyclopedia Britannica. https://www.britannica.com/science/delay-of-gratification
 
