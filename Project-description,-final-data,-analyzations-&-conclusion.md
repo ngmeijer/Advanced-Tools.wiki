@@ -10,7 +10,7 @@ The parameters that have been adjusted are the reward for finding collectibles, 
 
 I decided not to continue with the agent vs agent combat scenario, since I already have *a lot* of graphs. I still explored it to a far extent but did not include it in the final results. 
 
-I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/)), because of how it's relatively easy to use and good performance. 
+I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/), which is the company that developed it in the first place), because of how it's relatively easy to use and good performance. 
 
 <h1>Justification</h1>
 
@@ -20,7 +20,11 @@ I have always been intrigued by AI (as many others, introduced to it by NPC beha
 
 PPO is a popular reinforcement learning algorithm, that uses a stochastic policy rather than a deterministic one (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization).
 
-A stochastic policy means that the next state of the environment is fully determined by the action of its agents. That means that in this prototype, the environment is affected only 
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/29765ef3-a06b-403e-bb69-d8e48aceaad0)
+
+Source: (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization)
+
+This diagram visualizes the process of looping the PPO algorithm. The goal is to find the action which yields the highest reward possible. A collection of these actions mapped to certain states of the environment is called a 'policy'. The agent then uses this policy to determine what specific action resulted in the most desirable state (with the highest cumulative reward), which is then applied to the new behaviour of the agent. 
 
 <h1>Possible future iterations</h1>
 
