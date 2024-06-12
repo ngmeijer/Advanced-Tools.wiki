@@ -118,11 +118,19 @@ As established before, the 'high punishment, low reward' parameters demand the a
 
 <h2>Mixed reinforcement *without* health potions</h2>
 
+![MixedReinforcement-NoHP-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7e4a94a2-2fb8-42f0-88b5-1c363bf9b1ea)
 
+Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. 
+
+![MixedReinforcement-NoHP-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a599710c-af52-4fe7-90ed-6266f34b7e29)
+![MixedReinforcement-NoHP-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5df5dd90-01c9-4881-b3ee-f1f8da79db74)
+![MixedReinforcement-NoHP-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/44e78979-1759-4563-85e8-c02cd10ab251)
 
 <h1>Conclusion</h1>
 
+From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification', since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. 
 
+Since the agent receives its own health as an input, it eventually learned that `more health == better long term results`. A small remark can be made that the agent does not care about its max health; even though sometimes the current health would already be maxed out, health potions would still be collected. To further improve this behaviour, a possible iteration could be to provide a very small punishment (something like 0.0001) when the current health is already maxed out and a health potion was still collected. That would teach the agent that health should not be a priority at that moment, but instead should go for the actual goal: collectibles.
 
 <h1>Resources used</h1>
 
