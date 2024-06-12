@@ -150,8 +150,8 @@ If the goal, with health potions, is to:
 
 | Goal                                                | Without health potions | With health potions|
 | --------------------------------------------------- | ---------- | ------- |
-| Maximize survival time                              | LowPunish/HighReward, HighPunish/LowReward |  LowPunish/HighReward       |
-| Maximize cumulative reward                          |            |         |
+| Maximize survival time                              | HighPunish/LowReward           | LowPunish/HighReward, HighPunish/LowReward |
+| Maximize cumulative reward                          | LowPunish/HighReward, HighPunish/HighReward           | LowPunish/HighReward |
 
 <h1>Resources used</h1>
 
