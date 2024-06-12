@@ -10,7 +10,7 @@ The parameters that have been adjusted are the reward for finding collectibles, 
 
 I decided not to continue with the agent vs agent combat scenario, since I already have *a lot* of graphs. I still explored it to a far extent but did not include it in the final results. 
 
-I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/), which is the company that developed it in the first place), because of how it's relatively easy to use and good performance. 
+I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/), which is the company that developed it in the first place), because of how it's relatively easy to use and good performance. To get started with machine learning and to base the prototype off, I followed a [tutorial](https://www.youtube.com/watch?v=zPFU30tbyKs) from CodeMonkey.
 
 <h1>Justification</h1>
 
@@ -137,7 +137,7 @@ On the contrary, orange (low punishment, high reward) and yellow (high punishmen
 
 <h1>Conclusion</h1>
 
-From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification', since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. In fact, it is a possibility that attempting to collect the potion also carried a risk to be hit by a rock. 
+From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification' (Conti, 2024), since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. In fact, it is a possibility that attempting to collect the potion also carried a risk to be hit by a rock. 
 
 Since the agent receives its own health as an input, it eventually learned that `more health == better long term results`. A small remark can be made that the agent does not care about its max health; even though sometimes the current health would already be maxed out, health potions would still be collected. To further improve this behaviour, a possible iteration could be to provide a very small punishment (something like 0.0001) when the current health is already maxed out and a health potion was still collected. That would teach the agent that health should not be a priority at that moment, but instead should go for the actual goal: collectibles.
 
@@ -151,9 +151,11 @@ Depending on what we want the agent to achieve, different parameters are optimal
 
 Counting how often what parameter type occurs most often:
 
+```
 HighPunish/LowReward: ||
 LowPunish/HighReward: |||
 HighPunish/HighReward: |
+```
 
 It is clear that the parameter type LowPunish/HighReward offers the overall best performance, so the most balanced behaviour. 
 
@@ -161,7 +163,7 @@ It is clear that the parameter type LowPunish/HighReward offers the overall best
 
 Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization
 
-Conti, R. (2024, April 16). delay of gratification. Encyclopedia Britannica. https://www.britannica.com/science/delay-of-gratification
+Conti, R. (2024, April 16). Delay of gratification | Psychology, Self-Control & Benefits. Encyclopedia Britannica. https://www.britannica.com/science/delay-of-gratification
 
 Code Monkey. (2020, November 29). How to use Machine Learning AI in Unity! (ML-Agents) [Video]. YouTube. https://www.youtube.com/watch?v=zPFU30tbyKs
 
