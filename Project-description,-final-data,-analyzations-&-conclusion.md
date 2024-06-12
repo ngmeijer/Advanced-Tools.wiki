@@ -77,7 +77,7 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 
 
 ![PositiveReinforcement-Collectibles](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9f7dfa86-d0b8-48f9-9bde-fe6e1fd4ea43)
-![PositiveReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7dadb37d-4ce7-4d17-9c5f-57086d758f35)# 
+![PositiveReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7dadb37d-4ce7-4d17-9c5f-57086d758f35)
 <img width=400 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/3275cd64-ab52-4664-8d09-ab3bb3061940>
 <img width=400 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/8ccadfc5-6d9a-468c-a6be-2040810fe6d2>
 
