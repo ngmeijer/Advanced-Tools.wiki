@@ -123,12 +123,21 @@ As established before, the 'high punishment, low reward' parameters demand the a
 Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. 
 
 ![MixedReinforcement-NoHP-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a599710c-af52-4fe7-90ed-6266f34b7e29)
+
+Similar to the tests with health potions enabled, these tests with health potions disabled show that only the parameters 'high punishment, low reward' has been able to teach the agent that the priority is to avoid the rocks. The 'high punishment, high reward' also occasionally has some good results where the agent gets hit only once or twice, but clearly less efficient. The other parameters (so the ones that have a low punishment) are not enough to teach the agent to avoid rocks.
+
 ![MixedReinforcement-NoHP-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5df5dd90-01c9-4881-b3ee-f1f8da79db74)
+
+Corresponding to the rock hit count graph, this shows that only the parameters 'high punishment, low reward' is efficient in teaching the agent to survive (without health potions). All other paramaters show a stable trendline at around ~50 seconds per episode. 
+
 ![MixedReinforcement-NoHP-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/44e78979-1759-4563-85e8-c02cd10ab251)
+
+As expected, blue (low punishment, low reward) and grey (high punishment, low reward) allow very little cumulative reward building for the agent. 
+On the contrary, orange (low punishment, high reward) and yellow (high punishment, high reward) are both very capable of maximizing its reward.
 
 <h1>Conclusion</h1>
 
-From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification', since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. 
+From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification', since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. In fact, it is a possibility that attempting to collect the potion also carried a risk to be hit by a rock. 
 
 Since the agent receives its own health as an input, it eventually learned that `more health == better long term results`. A small remark can be made that the agent does not care about its max health; even though sometimes the current health would already be maxed out, health potions would still be collected. To further improve this behaviour, a possible iteration could be to provide a very small punishment (something like 0.0001) when the current health is already maxed out and a health potion was still collected. That would teach the agent that health should not be a priority at that moment, but instead should go for the actual goal: collectibles.
 
