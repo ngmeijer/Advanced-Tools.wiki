@@ -141,11 +141,7 @@ From this data, I can conclude the agent has been taught the concept of 'Delayed
 
 Since the agent receives its own health as an input, it eventually learned that `more health == better long term results`. A small remark can be made that the agent does not care about its max health; even though sometimes the current health would already be maxed out, health potions would still be collected. To further improve this behaviour, a possible iteration could be to provide a very small punishment (something like 0.0001) when the current health is already maxed out and a health potion was still collected. That would teach the agent that health should not be a priority at that moment, but instead should go for the actual goal: collectibles.
 
-Depending on what we want the agent to achieve, different parameters are optimal. 
-
-If the goal, with health potions, is to:
-* survive as long as possible, it seems that the best choice is either 'low punishment, high reward', or 'high punishment, low reward'.
-* maximize cumulative reward, the best choice is very clearly 'low punishment, high reward'.
+Depending on what we want the agent to achieve, different parameters are optimal. For convenience, I decided to create 2 different endgoals, differentiating whether or not health potions have been used.
 
 
 | Goal                                                | Without health potions | With health potions|
