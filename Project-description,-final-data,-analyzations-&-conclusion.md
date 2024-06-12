@@ -153,6 +153,14 @@ If the goal, with health potions, is to:
 | Maximize survival time                              | HighPunish/LowReward           | LowPunish/HighReward, HighPunish/LowReward |
 | Maximize cumulative reward                          | LowPunish/HighReward, HighPunish/HighReward           | LowPunish/HighReward |
 
+Counting how often what parameter type occurs most often:
+
+HighPunish/LowReward: ||
+LowPunish/HighReward: |||
+HighPunish/HighReward: |
+
+It is clear that the parameter type LowPunish/HighReward offers the overall best performance, so the most balanced behaviour. 
+
 <h1>Resources used</h1>
 
 Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization
