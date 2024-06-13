@@ -27,14 +27,6 @@ Source: (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning
 
 This diagram visualizes the process of looping the PPO algorithm. The goal is to find the action which yields the highest reward possible. A collection of these actions mapped to certain states of the environment is called a 'policy'. The agent then uses this policy to determine what specific action resulted in the most desirable state (with the highest cumulative reward), which is then applied to the new behaviour of the agent. 
 
-<h1>Possible future iterations</h1>
-
-Possible new developments could be to:
-
-* Fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game, this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. 
-* It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. This would result in a more dynamic environment, a more complex neural network and more interesting AI behaviour.
-
-
 <h1>Negative reinforcement</h1>
 
 While collecting data for negative reinforcement, it was found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, it was decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations, which is a good thing because there are a lot.
@@ -159,6 +151,14 @@ HighPunish/HighReward: |
 ```
 
 It is clear that the parameter type LowPunish/HighReward offers the overall best performance, so the most balanced behaviour. 
+
+<h1>Possible future iterations</h1>
+
+Possible new developments could be to:
+
+* Fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game, this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. 
+* It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. This would result in a more dynamic environment, a more complex neural network and more interesting AI behaviour.
+* Train the agent to ignore health potions when max health is reached; for example by punishing the agent with a very small amount (0.0001).
 
 <h1>Resources used</h1>
 
