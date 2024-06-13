@@ -1,16 +1,17 @@
 <h1>Project description</h1>
 
-In this project, I will be performing machine learning sessions, where data will be collected to compare different parameters and visualize what parameters result in the best behaviour for the training environment. At first the idea was to compare negative vs positive reinforcement, but while implementing the prototype, I realized that would not result in valid training data since the scenarios would be entirely different. The negative reinforcement learning would only result in a negative cumulative reward (that the agent tries to minimize as much as possible), so the best result the agent would ever get was 0. While the positive reinforcement scenario would theoretically allow the agent to gain sky-rocketing cumulative reward. 
+In this project, machine learning training sessions will be performed, where data will be collected to compare different parameters and visualize what parameters result in the best behaviour for the training environment. At first the idea was to compare negative vs positive reinforcement, but while implementing the prototype, I realized that would not result in valid training data since the scenarios would be entirely different. The negative reinforcement learning would only result in a negative cumulative reward (that the agent tries to minimize as much as possible), so the best result the agent would ever get was 0. While the positive reinforcement scenario would theoretically allow the agent to gain sky-rocketing cumulative reward. 
 
-So, I decided to only compare negative to negative reinforcement but with slightly different parameters each time, and the same for positive reinforcement. And to enable more interesting data, positive and negative reinforcement will be combined resulting in mixed reinforcement learning. 
+So, The decision was made to only compare negative to negative reinforcement but with slightly different parameters each time, and the same for positive reinforcement. And to enable more interesting data, positive and negative reinforcement will be combined resulting in mixed reinforcement learning. 
 
 The parameters that have been adjusted are the reward for finding collectibles, and the punishment for colliding with the falling rocks from the sky.
 
 >Implement the MLAgents package in Unity on a Machine Learning agent to enable it to learn to play a minigame: avoiding falling rocks, possibly engage into combat with other agents and collect valuable items, while the level becomes more difficult in terms of (for example) rock count, falling speed, damage & a dynamic environment as different parameter values, and compare the highscores for each unique set of level parameters (positive vs negative reinforcement learning).
 
-I decided not to continue with the agent vs agent combat scenario, since I already have *a lot* of graphs. I still explored it to a far extent but did not include it in the final results. 
+Eventually, the agent vs agent combat scenario was scrapped (or at least not continued), since there were already a lot of graphs with data.
+It's still been explored to a far extent but is not included in the final results. 
 
-I first wanted to implement my own machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by my teacher to use that package, I decided to go with that. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/), which is the company that developed it in the first place), because of how it's relatively easy to use and good performance. To get started with machine learning and to base the prototype off, I followed a [tutorial](https://www.youtube.com/watch?v=zPFU30tbyKs) from CodeMonkey.
+At first, the idea was to implement a custom machine learning algorithm, but after finding the MLAgents package in Unity and the recommendation by the course teacher to use that package, it seemed like a better option. The MLAgents package uses the PPO algorithm (Proximal Policy Optimization). It's a widely used and well-known machine learning algorithm (for example at [OpenAI](https://openai.com/index/openai-baselines-ppo/), which is the company that developed it in the first place), because of how it's relatively easy to use and good performance. To get started with machine learning and to base the prototype off, this [tutorial](https://www.youtube.com/watch?v=zPFU30tbyKs) from CodeMonkey was followed.
 
 <h1>Justification</h1>
 
@@ -28,24 +29,24 @@ This diagram visualizes the process of looping the PPO algorithm. The goal is to
 
 <h1>Possible future iterations</h1>
 
-To further develop this prototype, I would:
+Possible new developments could be to:
 
-* Fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game (since I have been wondering how machine learning could be applied to an actual game scenario), this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. 
+* Fully implement the combat aspect, with several weapon types and different advantages/disadvantages that come with them. In the context of a game, this trained agent could then be added to a PvE arena style game, where the player battles these trained agents for the highest score. 
 * It is also possible to add another dimension for agent movement (the Y-axis), so both the player and the agents would be allowed to maneuver even more around the level. This would result in a more dynamic environment, a more complex neural network and more interesting AI behaviour.
 
 
 <h1>Negative reinforcement</h1>
 
-While collecting data for negative reinforcement, I found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, I decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations I have, which is a good thing because there are a lot.
+While collecting data for negative reinforcement, it was found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, it was decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations, which is a good thing because there are a lot.
 
-So for negative reinforcement, I will visualize the following scenarios:
+So for negative reinforcement, the following scenarios will be tested:
 
 * Low rock damage, high punishment
 * Low rock damage, low punishment
 * Low rock damage, high punishment with health potions
 * Low rock damage, low punishment with health potions.
 
-As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct. Specifically, it is related to a form of delayed gratification, since it allows the agent to spend a longer amount of time in the environment to maximize its cumulative reward. In hindsight, I realize that using health potions in an environment that only allows negative reinforcement has no effect, since there is no way to *maximize* its reward, but rather only *minimize its negative cumulative reward*. 
+As described earlier (in another post), the health potions themselves do not provide any reward but rather a health boost which allows the agent to survive longer. This should teach the agent some form of survival instinct. Specifically, it is related to a form of delayed gratification, since it allows the agent to spend a longer amount of time in the environment to maximize its cumulative reward. In hindsight, it seems that using health potions in an environment that only allows negative reinforcement has no effect, since there is no way to *maximize* its reward, but rather only *minimize its negative cumulative reward*. 
 
 <img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/61edca63-6083-49c9-b8c6-9da02bf05f7d>
 <img width=1300 src=https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e002e476-3add-42c1-be7f-6a75d708e737>
@@ -60,11 +61,11 @@ Comparing the data sets of a low punishment (-0.1) vs a high punishment (-0.9), 
 
 The boxplot for episode duration also shows a much smaller boxplot size, showing that most (exceptions being the outliers ranging to 40 seconds) episodes fulfilled the episode at 120 seconds.
 
-With these data analysises, I can conclude that a lower/less harsh punishment results in an agent that is more motivated to learn. 
+With these data analysises, it can be concluded that a lower/less harsh punishment results in an agent that is more motivated to learn. 
 
 <h1>Positive reinforcement</h1>
 
-As for positive reinforcements, the data sets I collected are from the following scenarios:
+As for positive reinforcements, the data sets that have been collected are from the following scenarios:
 
 * low collectible reward (0.1)
 * medium collectible reward (0.5)
@@ -84,11 +85,11 @@ In the boxplot for the high reward, there are quite a lot of data outliers, mean
 
 <h1>Mixed reinforcement</h1>
 
-Now, I want to test what happens when both positive and negative reinforcement (with health potions vs without) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
+Now, the goal is to test what happens when both positive and negative reinforcement (with health potions vs without) are combined. This gives the agent a purpose (collecting coins) and a danger source (falling rocks), as well as a way to sustain itself (health potions). This should result in a more complex behaviour, since there will be times it must choose between an immediate reward (the coins), avoiding damage and therefore a punishment (the rocks), or risk damage but a guaranteed health boost. Choosing to go for the health potions could result in a higher cumulative reward in the long-term, since having more health means the agent can go on longer collecting coins.
 
 
 <h2>Mixed reinforcement *with* health potions</h2>
-The tests I will include for this are:
+The tests for this are:
 
 * Low rock punishment, low collectible reward
 * Low rock punishment, high collectible reward
@@ -99,7 +100,7 @@ All sessions will have health potions enabled.
 
 ![MixedReinforcement-HealthPotionCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c033d0f3-eb67-4fbf-b8da-c400c224f8cd)
 
-In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost, so no immediate effect on the cumulative reward. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description I found is 'sacrificing your happiness today so that you can be happy tomorrow'. 
+In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost, so no immediate effect on the cumulative reward. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description for this is 'sacrificing your happiness today so that you can be happy tomorrow'. 
 
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
 
@@ -137,11 +138,11 @@ On the contrary, orange (low punishment, high reward) and yellow (high punishmen
 
 <h1>Conclusion</h1>
 
-From this data, I can conclude the agent has been taught the concept of 'Delayed Gratification' (Conti, 2024), since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. In fact, it is a possibility that attempting to collect the potion also carried a risk to be hit by a rock. 
+From this data, it can concluded that the agent has been taught the concept of 'Delayed Gratification' (Conti, 2024), since there were unavoidably moments during the training where it had to choose between an immediate reward (a coin), or sacrificing that immediate gratification and instead go for long-term survival (a small health boost). The health boost itself gave *no* reward in terms of adding a value to the cumulative reward, which is how the agent determines if its last action yielded any desirable results. In fact, it is a possibility that attempting to collect the potion also carried a risk to be hit by a rock. 
 
 Since the agent receives its own health as an input, it eventually learned that `more health == better long term results`. A small remark can be made that the agent does not care about its max health; even though sometimes the current health would already be maxed out, health potions would still be collected. To further improve this behaviour, a possible iteration could be to provide a very small punishment (something like 0.0001) when the current health is already maxed out and a health potion was still collected. That would teach the agent that health should not be a priority at that moment, but instead should go for the actual goal: collectibles.
 
-Depending on what we want the agent to achieve, different parameters are optimal. For convenience, I decided to create 2 different endgoals, differentiating whether or not health potions have been used.
+Depending on what we want the agent to achieve, different parameters are optimal. For convenience, 2 different endgoals were created in the table, differentiating whether or not health potions have been used.
 
 
 | Goal                                                | Without health potions | With health potions|
