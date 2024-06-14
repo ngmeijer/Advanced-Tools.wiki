@@ -17,6 +17,20 @@ At first, the idea was to implement a custom machine learning algorithm, but aft
 
 I have always been intrigued by AI (as many others, introduced to it by NPC behaviour in games). So during some Personal Portfolio courses, many group projects and now the Advanced Tools course, I have been exploring different directions the Artificial Intelligence field can go in. That includes behaviour trees, finite state machines, pathfinding algorithms, flocking behaviour, flowfields and machine learning. It is probably the direction I will do my graduation in and perhaps also my specialty after graduation (eventually, very possible I will first become a general Unity Developer). I chose to use the PPO algorithm, since it is the algorithm used by the tutorial I followed, and one of the most well-known reinforcement learning algorithms there is so it seemed like a good starting point for my first encounter with machine learning.
 
+<h3>Rubric justification</h3>
+
+I expect this will be a `sufficient`, but hopefully a `good`, since I did my best to make the code reusable. 
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/6a4b1d40-da64-478c-b12c-c90c483c1efd)
+
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/bbe7cb4f-97b7-4053-b3c6-3b13102a5c87)
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9e0bf66a-1579-4fca-a148-684e205e3991)
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/4b6d0a44-867a-4d2c-8764-744aad804b3a)
+
+Excellent, since the report is done on this Github Wiki, and my commits show descriptive messages and are organized using branches. (I however did not need to merge anything).
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/21d53420-7ea6-4aef-87bf-f1bffd535ac2)
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/533c3d2c-723b-4f76-8ce0-f9c559022536)
+
+
 <h2>PPO (Promixal Policy Optimization)</h2>
 
 PPO is one of the most popular reinforcement learning algorithms out there (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning Algorithms: The Progress from Basic Q-learning to Proximal Policy. . . ResearchGate. https://www.researchgate.net/publication/369759263_Understanding_Reinforcement_Learning_Algorithms_The_Progress_from_Basic_Q-learning_to_Proximal_Policy_Optimization).
