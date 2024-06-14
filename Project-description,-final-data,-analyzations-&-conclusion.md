@@ -19,11 +19,16 @@ I have always been intrigued by AI (as many others, introduced to it by NPC beha
 
 <h3>Rubric justification</h3>
 
-I expect this will be a `sufficient`, but hopefully a `good`, since I did my best to make the code reusable. 
+Sufficient, but hopefully a 'good', since I did my best to make the code reusable. 
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/6a4b1d40-da64-478c-b12c-c90c483c1efd)
 
+Good, since there are boxplots displaying the distribution of collectible count over several reward sizes, for example.  
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/bbe7cb4f-97b7-4053-b3c6-3b13102a5c87)
+
+Good, since I feel like I understand the concept of machine learning enough for this.
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9e0bf66a-1579-4fca-a148-684e205e3991)
+
+Excellent, since one scientific resource has been used for this prototype, explaining delayed gratification (Chadi & Mousannif, 2023), as well as the future iterations that have been written at the end of the report explaining how the behaviour can be made more complex.
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/4b6d0a44-867a-4d2c-8764-744aad804b3a)
 
 Excellent, since the report is done on this Github Wiki, and my commits show descriptive messages and are organized using branches. (I however did not need to merge anything).
@@ -45,7 +50,7 @@ This diagram visualizes the process of looping the PPO algorithm. The goal is to
 
 * Fully vs Partially Observable
 
-Partially. There are 2 sensors, a `CameraSensor` for detecting the falling obstacles but it can only detect a limited area in width, height and depth.
+Partially. There are 2 sensors, a `CameraSensor` for detecting the falling obstacles but it can only detect a limited area in width, height and depth. And a RayPerceptionSensor3D to detect all colliders surrounding the agent, such as walls, other agents, collectibles and health potions.
 
 * Single vs Multiagent
 
