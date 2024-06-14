@@ -158,44 +158,52 @@ The graph shows that a LowPunish/HighReward environment results in the most heal
 As compared to 'LowPunish/LowReward', the value at episode 17 is 0, whereas at episode 1176, it is only 19 potions.
 
 This  is confirmed by the boxplot, where the median is above all of the other 3rd quartiles. This means that half of the values are already higher than 75% of 'LowPunish/LowReward', for example. 
+
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
 ![MixedReinforcement-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e3b399ae-6252-4c6a-a5d4-4ed589879c3d)
 
-Here, we can see how well the agent performs collecting coins while avoiding rocks simultaneously. Unsurprisingly, the low rock punishment combined with high coin reward results in the best collecting behaviour. However, an unexpected result is that the 'low punishment, low reward' parameters are placed 2nd in this tier, so even better than the 'high punishment, high reward' parameters. 
+Here, we can see how well the agent performs collecting coins while avoiding rocks simultaneously. Unsurprisingly, the low rock punishment combined with high coin reward results in the best collecting behaviour. However, an unexpected result is that the LowPunish/HighReward is placed 2nd in this tier, so even better than the HighPunish/HighReward parameters. The boxplot shows that the median of LowPunish/HighReward is around the upper quartile indicator of LowPunish/LowReward, indicating that half of the results of LowPunish/HighReward are better than 75% of the LowPunish/LowReward data.
 
-And as predicted, the 'high punishment, low reward' results in very little collection behaviour activation. 
+And as predicted, the HighPunish/LowReward results in very little collection behaviour activation. 
 
 ![MixedReinforcement-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/24eba28a-8e8d-45f9-b0e5-b0c9b5ceb63e)
 ![MixedReinforcement-RockHitCountDistribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e7ec962f-48c4-4085-8f43-921c2416a985)
 
 As for the 'rock hitting' data, it is clear that taking more risk by acting greedily towards collectibles results in more rocks being hit, since most behaviours show a rising trend in rock hit count, with the 'low punishment, high reward' again taking the lead. It seems that the 'high punishment, high reward' and 'low punishment, low reward' result in roughly the same behaviour, which is again a rising trendline.
 
+The boxplot shows again that the LowPunish/HighReward yields the best results, compared to for example HighPunish/HighReward. The median of that is at the level of the 1st quartile of LowPunish/HighReward, meaning the latter performed better. 
+
 ![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
 ![MixedReinforcement-Duration-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c26aeb13-d59d-4076-a67e-b9db88b3b5d8)
 
+The graph does not provide a clear indication of which parameters are best. However, from the boxplot can be deduced that again, LowPunish/HighReward is the most optimal, since the range of the boxplot is smallest. The 1st quartile is the highest of all 4. 
 
 ![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
 ![MixedReinforcement-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/3778196d-7909-44b9-b736-b37f37c3b39b)
 
-
-As established before, the 'high punishment, low reward' parameters demand the agent takes very little action besides trying to avoid rocks as best it can. All parameter scenarios are able to teach the agent to live longer, since they all show a rising trendline in agent survival time. However, there is not one behaviour that is ultimately superior to the others, probably because the max amount of time an episode can take (120s) is just too short to show  any significant winner.
+Very clearly, the graph shows that the LowPunish/HighReward type is most capable of maximizing the cumulative reward. Confirmed by the boxplot, the median is above all other 3rd quartiles, meaning that at least 50% of the data is better than at least 75% of the data from the other types.
 
 <h2>Mixed reinforcement *without* health potions</h2>
 
 ![MixedReinforcement-NoHP-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7e4a94a2-2fb8-42f0-88b5-1c363bf9b1ea)
-![MixedReinforcement-NoHP-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/8ea4638f-0f9c-424b-821a-bd83f594119b)
+![MixedReinforcement-NoHP-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/383b2084-20f9-4213-bc1a-a29290c73693)
 
 Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. 
 
 ![MixedReinforcement-NoHP-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a599710c-af52-4fe7-90ed-6266f34b7e29)
+![MixedReinforcement-NoHP-RockHitCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/41efcbd3-22e3-4fa1-bf31-220ec2732544)
 
 Similar to the tests with health potions enabled, these tests with health potions disabled show that only the parameters 'high punishment, low reward' has been able to teach the agent that the priority is to avoid the rocks. The 'high punishment, high reward' also occasionally has some good results where the agent gets hit only once or twice, but clearly less efficient. The other parameters (so the ones that have a low punishment) are not enough to teach the agent to avoid rocks.
 
 ![MixedReinforcement-NoHP-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5df5dd90-01c9-4881-b3ee-f1f8da79db74)
+![MixedReinforcement-NoHP-Duration-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/1297609f-a89d-4829-be6e-23e38e733548)
+
 
 Corresponding to the rock hit count graph, this shows that only the parameters 'high punishment, low reward' is efficient in teaching the agent to survive (without health potions). All other paramaters show a stable trendline at around ~50 seconds per episode. 
 
 ![MixedReinforcement-NoHP-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/44e78979-1759-4563-85e8-c02cd10ab251)
+![MixedReinforcement-NoHP-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a597edd8-5fb3-4a9a-b1db-fbc711ad4b80)
+
 
 As expected, blue (low punishment, low reward) and grey (high punishment, low reward) allow very little cumulative reward building for the agent. 
 On the contrary, orange (low punishment, high reward) and yellow (high punishment, high reward) are both very capable of maximizing its reward.
