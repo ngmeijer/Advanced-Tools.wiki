@@ -150,21 +150,33 @@ The tests for this are:
 All sessions will have health potions enabled.
 
 ![MixedReinforcement-HealthPotionCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c033d0f3-eb67-4fbf-b8da-c400c224f8cd)
+![MixedReinforcement-HealthPotion-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/4f8639de-a5f5-4663-ae38-d03982488d34)
 
 In this graph, the amount of health potions that are collected for each episode are visualized. As mentioned before, the health potions themselves *do not* provide any reward, only a health boost, so no immediate effect on the cumulative reward. This means that the agent has to learn from the long-term affects before it starts seeing the potion as valuable. It is valuable because the health boost allows the agent to survive longer, which in turn allows it to collect more collectibles, resulting in a higher cumulative reward. This is a variation of 'delayed gratification'. A nice description for this is 'sacrificing your happiness today so that you can be happy tomorrow'. 
 
+The graph shows that a LowPunish/HighReward environment results in the most health potions being collected. This is clear by taking a point from around episode ~17, which is 1 potion, and the value at episode 1176, where the value is 76 potions (accurate data retrieved from table). 
+As compared to 'LowPunish/LowReward', the value at episode 17 is 0, whereas at episode 1176, it is only 19 potions.
+
+This  is confirmed by the boxplot, where the median is above all of the other 3rd quartiles. This means that half of the values are already higher than 75% of 'LowPunish/LowReward', for example. 
 ![MixedReinforcement-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/99b01b65-f4bc-49e3-9333-31857c7a1d05)
+![MixedReinforcement-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e3b399ae-6252-4c6a-a5d4-4ed589879c3d)
 
 Here, we can see how well the agent performs collecting coins while avoiding rocks simultaneously. Unsurprisingly, the low rock punishment combined with high coin reward results in the best collecting behaviour. However, an unexpected result is that the 'low punishment, low reward' parameters are placed 2nd in this tier, so even better than the 'high punishment, high reward' parameters. 
 
 And as predicted, the 'high punishment, low reward' results in very little collection behaviour activation. 
 
 ![MixedReinforcement-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/24eba28a-8e8d-45f9-b0e5-b0c9b5ceb63e)
+![MixedReinforcement-RockHitCountDistribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e7ec962f-48c4-4085-8f43-921c2416a985)
 
 As for the 'rock hitting' data, it is clear that taking more risk by acting greedily towards collectibles results in more rocks being hit, since most behaviours show a rising trend in rock hit count, with the 'low punishment, high reward' again taking the lead. It seems that the 'high punishment, high reward' and 'low punishment, low reward' result in roughly the same behaviour, which is again a rising trendline.
 
 ![MixedReinforcement-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/d7e05b7e-22c8-4920-bf2e-98a76684c940)
+![MixedReinforcement-Duration-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/c26aeb13-d59d-4076-a67e-b9db88b3b5d8)
+
+
 ![MixedReinforcement-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/ca354309-7d00-42c1-b951-5b05d92cfe44)
+![MixedReinforcement-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/3778196d-7909-44b9-b736-b37f37c3b39b)
+
 
 As established before, the 'high punishment, low reward' parameters demand the agent takes very little action besides trying to avoid rocks as best it can. All parameter scenarios are able to teach the agent to live longer, since they all show a rising trendline in agent survival time. However, there is not one behaviour that is ultimately superior to the others, probably because the max amount of time an episode can take (120s) is just too short to show  any significant winner.
 
