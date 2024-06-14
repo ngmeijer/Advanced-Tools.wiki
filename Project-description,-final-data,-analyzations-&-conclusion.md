@@ -188,7 +188,7 @@ Very clearly, the graph shows that the LowPunish/HighReward type is most capable
 ![MixedReinforcement-NoHP-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7e4a94a2-2fb8-42f0-88b5-1c363bf9b1ea)
 ![MixedReinforcement-NoHP-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/383b2084-20f9-4213-bc1a-a29290c73693)
 
-Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. 
+Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. As for internal comparison, it is a close call between LowPunish/HighReward and HighPunish/HighReward, but HighPunish/HighReward managed to be most capable for this test, as is clear from the boxplot since the 3rd quartile (top side) is slightly higher. 
 
 ![MixedReinforcement-NoHP-RockHitCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a599710c-af52-4fe7-90ed-6266f34b7e29)
 ![MixedReinforcement-NoHP-RockHitCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/41efcbd3-22e3-4fa1-bf31-220ec2732544)
@@ -198,15 +198,20 @@ Similar to the tests with health potions enabled, these tests with health potion
 ![MixedReinforcement-NoHP-Duration](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/5df5dd90-01c9-4881-b3ee-f1f8da79db74)
 ![MixedReinforcement-NoHP-Duration-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/1297609f-a89d-4829-be6e-23e38e733548)
 
-
-Corresponding to the rock hit count graph, this shows that only the parameters 'high punishment, low reward' is efficient in teaching the agent to survive (without health potions). All other paramaters show a stable trendline at around ~50 seconds per episode. 
+Corresponding to the rock hit count graph, this shows that only the parameters 'high punishment, low reward' is efficient in teaching the agent to survive (without health potions). All other paramaters show a stable trendline at around ~50 seconds per episode. In the boxplot, it is clear as well that HighPunish/LowReward yielded the longest episodes the most often, since the 3rd quartile exceeds the others by far, and the median is around the same position as the other 3rd quartiles.
 
 ![MixedReinforcement-NoHP-CumulativeReward](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/44e78979-1759-4563-85e8-c02cd10ab251)
 ![MixedReinforcement-NoHP-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/a597edd8-5fb3-4a9a-b1db-fbc711ad4b80)
 
+As expected, LowPunish/LowReward and HighPunish/LowReward allow very little cumulative reward building for the agent. 
+On the contrary, LowPunish/HighReward and HighPunish/HighReward are both very capable of maximizing its reward. They offer similar performance, but HighPunish/HighReward is slightly better. This corresponds to the CollectibleCount data, for both the tests including and excluding health potions.
 
-As expected, blue (low punishment, low reward) and grey (high punishment, low reward) allow very little cumulative reward building for the agent. 
-On the contrary, orange (low punishment, high reward) and yellow (high punishment, high reward) are both very capable of maximizing its reward.
+<h1>Mixed reinforcement: comparing health potions vs without</h1>
+
+Only the CumulativeReward data will be used for this comparison. The boxplots show that the health potions have allowed the agent to be much more capable of maximizing the cumulative reward, but only as much for the LowPunish/HighReward parameters.
+
+![MixedReinforcement-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/f28d87fa-2164-49ce-91a0-256249b992db)
+![MixedReinforcement-NoHP-CumulativeReward-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/83ae594a-990c-4bb6-a43e-19b06bbd7318)
 
 <h1>Conclusion</h1>
 
