@@ -54,7 +54,7 @@ The environment would be classified as both static (the position of the collecti
 
 * Discrete vs Continuous
 
-Continuous. In the `BehaviorParameters` script in Unity, I am only using the ContinuousActions collection, since I need the precision that the output provides.
+Continuous. In the `BehaviorParameters` script in Unity, only ContinuousActions collection is being used, since the agent needs the precision that output provides.
 
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e7aa26e3-89f4-4406-8bb3-6336de4eccb8)
 
