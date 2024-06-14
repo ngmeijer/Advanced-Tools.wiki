@@ -183,6 +183,7 @@ As established before, the 'high punishment, low reward' parameters demand the a
 <h2>Mixed reinforcement *without* health potions</h2>
 
 ![MixedReinforcement-NoHP-CollectibleCount](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/7e4a94a2-2fb8-42f0-88b5-1c363bf9b1ea)
+![MixedReinforcement-NoHP-CollectibleCount-Distribution](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/8ea4638f-0f9c-424b-821a-bd83f594119b)
 
 Reading this graph (mixed reinforcement without health potions), it is very obvious the performance *with* health potions regarding the collection of coins is much better compared to mixed reinforcement without health potions. As you can see, with a 'low punishment, high reward', the agent is able to collect ~350 coins after 1200 training episodes, whereas the agent is only able to collect anywhere between ~50 and ~150 coins when health potions are disabled. 
 
