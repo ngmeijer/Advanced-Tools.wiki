@@ -1,6 +1,6 @@
 Welcome to the Advanced-Tools wiki!
 
-This is still a course in progress, but you can follow along here on the wiki.
+The final report can be found at [final report](https://github.com/ngmeijer/Advanced-Tools/wiki/Project-description,-final-data,-analyzations-&-conclusion).
 
 __Please refer to the sidebar on the right!__
 
