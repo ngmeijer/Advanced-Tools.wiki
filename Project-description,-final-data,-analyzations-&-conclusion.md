@@ -27,6 +27,46 @@ Source: (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning
 
 This diagram visualizes the process of looping the PPO algorithm. The goal is to find the action which yields the highest reward possible. A collection of these actions mapped to certain states of the environment is called a 'policy'. The agent then uses this policy to determine what specific action resulted in the most desirable state (with the highest cumulative reward), which is then applied to the new behaviour of the agent. 
 
+<h2>Classifying the prototype with the lecture content</h2>
+
+* Fully vs Partially Observable
+
+Partially. There are 2 sensors, a `CameraSensor` for detecting the falling obstacles but it can only detect a limited area in width, height and depth.
+
+* Single vs Multiagent
+
+In training, multiagent to speed the training up. They are behaving competitively, because even though they are not aware of eachother, the goal is still to perform better than the last episode. 
+
+In inference (which has not been tested for this prototype), it could be both single AND multi agent. In a real level, there could be several AI agents roaming around, or only 1. Depending on how the behaviour evolves, the agents can choose to work together or chase their own goals.
+
+* Deterministic vs Stochastic
+
+Stochastic, because the positions of the falling rocks are completely random (Brownlee, 2020). The same goes for the position of the collectibles.
+Since the agent is learning during that process, it affects the machine learning algorithm. 
+
+* Episodic vs Sequential
+
+Episodic, since the environment resets every 120 seconds. So looking at the big picture, that means there are no long-term consequences. Collecting coins only affect the (almost) immediate next state of the environment. 
+
+* Static vs Dynamic
+
+The environment would be classified as both static (the position of the collectibles only change if the agent picks one of them up), and dynamic, since the falling obstacles are fully random
+
+* Discrete vs Continuous
+
+Continuous. In the `BehaviorParameters` script in Unity, I am only using the ContinuousActions collection, since I need the precision that the output provides.
+
+![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/e7aa26e3-89f4-4406-8bb3-6336de4eccb8)
+
+
+Agent type: Goal-based Agent.
+
+> Uses an internal model to decide its action based on specific goals.
+Goals describe the desirable situation.
+
+Initially, the agent does not know what the goal is. But by following the process, the agent will learn what those goals should be (finding collectibles and avoiding obstacles). 
+
+
 <h1>Negative reinforcement</h1>
 
 While collecting data for negative reinforcement, it was found that the 'high damage' tests didn't yield any useful results for the amount of episodes (=1200) (or at least not significant) while learning from the environment. The agent would keep colliding with rocks, and the episodes would take the same amount of time at the end of training as at the start. That is because after 2 hits, the episode would end which really limited the learning capacity of the agent. For that reason, it was decided to move forward only with low damage combined with either a high or a low punishment for hitting the rocks. This also decreases the amount of graphs/data visualizations, which is a good thing because there are a lot.
@@ -169,3 +209,5 @@ Conti, R. (2024, April 16). Delay of gratification | Psychology, Self-Control & 
 Code Monkey. (2020, November 29). How to use Machine Learning AI in Unity! (ML-Agents) [Video]. YouTube. https://www.youtube.com/watch?v=zPFU30tbyKs
 
 Yosider. (n.d.-a). ml-agents-1/docs/Training-PPO.md at master · yosider/ml-agents-1. GitHub. https://github.com/yosider/ml-agents-1/blob/master/docs/Training-PPO.md
+
+Brownlee, J. (2020, July 23). What does stochastic mean in machine learning? MachineLearningMastery.com. https://machinelearningmastery.com/stochastic-in-machine-learning/
