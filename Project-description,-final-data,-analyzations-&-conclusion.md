@@ -46,6 +46,8 @@ Source: (Chadi, M., & Mousannif, H. (2023). Understanding Reinforcement Learning
 
 This diagram visualizes the process of looping the PPO algorithm. The goal is to find the action which yields the highest reward possible. A collection of these actions mapped to certain states of the environment is called a 'policy'. The agent then uses this policy to determine what specific action resulted in the most desirable state (with the highest cumulative reward), which is then applied to the new behaviour of the agent. 
 
+To visualize a scenario: there is an environment where there are coins scattered all over the ground. The agent collides with these coins by chance, since it hasn't learned to look for them yet. When they collide, a reward (any number in the range of 0-1) is given, and the coin disappears. Now at first, the agent won't realize that that is the goal. But when it happens more often, the agent will connect the dots between colliding with a gameobject that is tagged 'coin', and receiving a reward. 
+
 <h2>Classifying the prototype with the lecture content</h2>
 
 * Fully vs Partially Observable
@@ -256,3 +258,5 @@ Code Monkey. (2020, November 29). How to use Machine Learning AI in Unity! (ML-A
 Yosider. (n.d.-a). ml-agents-1/docs/Training-PPO.md at master · yosider/ml-agents-1. GitHub. https://github.com/yosider/ml-agents-1/blob/master/docs/Training-PPO.md
 
 Brownlee, J. (2020, July 23). What does stochastic mean in machine learning? MachineLearningMastery.com. https://machinelearningmastery.com/stochastic-in-machine-learning/
+
+Edan Meyer. (2021, May 20). Proximal policy optimization explained [Video]. YouTube. https://www.youtube.com/watch?v=HrapVFNBN64
