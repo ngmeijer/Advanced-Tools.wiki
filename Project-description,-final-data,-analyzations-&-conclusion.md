@@ -31,7 +31,7 @@ Good, since I feel like I understand the concept of machine learning enough for 
 Excellent, since one scientific resource has been used for this prototype, explaining delayed gratification (Chadi & Mousannif, 2023), as well as the future iterations that have been written at the end of the report explaining how the behaviour can be made more complex.
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/4b6d0a44-867a-4d2c-8764-744aad804b3a)
 
-Excellent, since I did the report on a Github wiki page
+Good, since I did the report on a Github wiki page
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/21d53420-7ea6-4aef-87bf-f1bffd535ac2)
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/533c3d2c-723b-4f76-8ce0-f9c559022536)
 
