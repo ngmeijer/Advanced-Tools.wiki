@@ -22,10 +22,10 @@ I have always been intrigued by AI (as many others, introduced to it by NPC beha
 Sufficient, but hopefully a 'good', since I did my best to make the code reusable. 
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/6a4b1d40-da64-478c-b12c-c90c483c1efd)
 
-Good, since there are boxplots displaying the distribution of collectible count over several reward sizes, for example.  
+Good, since there are boxplots displaying the distribution of collectible count over several reward sizes, and comparing the position of the median to the other boxplots, for example.  
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/bbe7cb4f-97b7-4053-b3c6-3b13102a5c87)
 
-Good, since I feel like I understand the concept of machine learning enough for this.
+Good, since I feel like I understand the concept of machine learning enough for this (but not quite sure what to expect of this rubric part?)
 ![image](https://github.com/ngmeijer/Advanced-Tools/assets/58357808/9e0bf66a-1579-4fca-a148-684e205e3991)
 
 Excellent, since one scientific resource has been used for this prototype, explaining delayed gratification (Chadi & Mousannif, 2023), as well as the future iterations that have been written at the end of the report explaining how the behaviour can be made more complex.
